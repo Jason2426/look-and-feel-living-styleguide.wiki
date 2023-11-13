@@ -1,0 +1,1 @@
+[Interface inventory in Miro ](https://miro.com/welcomeonboard/VHgzbzc0MjVnVWQ1TGFXeHBKY0tCUTgwcmVWczVLejc5S1M5YnllU1E1OUd4RDVPQ3pQMDQwdFJNU1lZWE1MOHwzNDU4NzY0NTYzNTk4MzQxNDcwfDI=?share_link_id=667946376599)
